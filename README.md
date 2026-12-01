@@ -39,6 +39,8 @@ Kostify dikembangkan untuk membantu proses tersebut melalui beberapa fungsi utam
 
 Dari sisi akademik, proyek ini menjadi sarana penerapan konsep Object Oriented Programming, seperti enkapsulasi, pemisahan tanggung jawab kelas, dan arsitektur berlapis dalam aplikasi berbasis database.
 
+---
+
 ## Fitur
 
 | Fitur | Deskripsi |
@@ -53,6 +55,8 @@ Dari sisi akademik, proyek ini menjadi sarana penerapan konsep Object Oriented P
 | Status Tagihan | Memantau status belum lunas, sebagian, lunas, dan jatuh tempo |
 | Riwayat Pembayaran | Menampilkan nominal, tanggal, dan bukti pembayaran |
 
+---
+
 ### Metode Pembayaran
 
 | Metode | Jumlah Pembayaran | Status Lunas |
@@ -62,6 +66,8 @@ Dari sisi akademik, proyek ini menjadi sarana penerapan konsep Object Oriented P
 | Cicilan | Nominal dan jumlah pembayaran fleksibel | Manual melalui tombol Tandai Lunas |
 
 Setiap pembayaran wajib menyertakan bukti transfer. Metode pembayaran dipilih pada input pertama dan tidak dapat diubah setelahnya.
+
+---
 
 ## Teknologi
 
@@ -76,6 +82,8 @@ Setiap pembayaran wajib menyertakan bukti transfer. Metode pembayaran dipilih pa
 | Docker | Menjalankan database MySQL |
 | Make | Otomatisasi dependensi, kompilasi, dan menjalankan aplikasi |
 
+---
+
 ## Arsitektur
 
 ```mermaid
@@ -87,6 +95,8 @@ flowchart LR
     D --> DB[("MySQL<br/>kostify_db")]
     S --> U["uploads/bukti<br/>Foto Pembayaran"]
 ```
+
+---
 
 ## Struktur Proyek
 
@@ -111,6 +121,7 @@ Kostify/
         ├── css/
         └── js/
 ```
+---
 
 ## Persyaratan
 
@@ -122,6 +133,8 @@ Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:
 - Browser modern seperti Chrome, Firefox, Safari, atau Edge.
 
 Secara default, dependensi JavaFX diunduh untuk macOS Apple Silicon. Untuk sistem operasi lain, sesuaikan konfigurasi platform pada `Makefile`.
+
+---
 
 ## Instalasi dan Menjalankan
 
@@ -191,6 +204,8 @@ Konfigurasi koneksi database dapat ditemukan pada:
 
 Sesuaikan konfigurasi tersebut apabila menggunakan port, username, atau password MySQL yang berbeda.
 
+---
+
 ## Akun Demo
 
 | Email | Password |
@@ -239,6 +254,8 @@ Pilih metode Lunas Langsung, masukkan nominal penuh, unggah bukti transfer, lalu
 
 Status tagihan akan berubah menjadi Lunas secara otomatis.
 
+---
+
 ## Dokumentasi Database
 
 Skema database dapat ditemukan pada:
@@ -253,22 +270,34 @@ Database Kostify terdiri dari beberapa tabel utama:
 - `PEMBAYARAN` — menyimpan tagihan sewa bulanan.
 - `PEMBAYARAN_DETAIL` — menyimpan rincian pembayaran dan bukti transfer.
 
+---
+
 ## Tim Pengembang
 
 Proyek ini dikembangkan oleh Kelompok 5 untuk mata kuliah Pemrograman Berorientasi Objek di Universitas Syiah Kuala.
 
 | Nama | NIM |
 | --- | --- |
-| Nama anggota 1 | NIM |
-| Nama anggota 2 | NIM |
-| Nama anggota 3 | NIM |
-| Nama anggota 4 | NIM |
+| Siti Tara Maisura | 250810701100012 |
+| M.Dzaky Syraj | 250810701100051 |
+| Mirza Nur Akhyar | 250810701100087 |
+| T. Haikal Saputra | 250810701100112 |
 
 ## Maintainer
+
+Mirza Nur Akhyar
 
 GitHub: [@yuenothingelse](https://github.com/yuenothingelse)
 
 ## Lisensi
 
 Lihat berkas [LICENSE](LICENSE) untuk informasi lisensi proyek.
+
+---
+
+<div align="center">
+
+**Dibuat dengan Java ☕ untuk memudahkan pengelolaan kost**
+
+</div>
 
