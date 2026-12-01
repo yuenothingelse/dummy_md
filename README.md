@@ -1,12 +1,9 @@
  <div align="center">
 
 # Kostify
-
 **Sistem Manajemen Kost**
 
 Proyek Object Oriented Programming  
-Universitas Syiah Kuala
-
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat&logo=java&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql&logoColor=white)
