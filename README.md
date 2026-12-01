@@ -1,230 +1,279 @@
-<div align="center">
-
 # Kostify
 
-**Sistem Manajemen Kost / Boarding House**
+**Sistem Manajemen Kost**
 
-Proyek Object Oriented Programming — Java, JavaFX, dan MySQL
+Aplikasi desktop untuk membantu pengelola kost mengelola kamar, penghuni, dan pembayaran sewa dalam satu sistem.
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaFX-Launcher-007396?style=for-the-badge&logo=java&logoColor=white" alt="JavaFX"/>
-  <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Docker-Database-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-Antarmuka-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML CSS JS"/>
-  <img src="https://img.shields.io/badge/OOP-Project-6C63FF?style=for-the-badge" alt="OOP"/>
-</p>
+Proyek Object Oriented Programming — Universitas Syiah Kuala
 
-</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Java"/>   \<img src="[https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=java&logoColor=white](https://img.shields.io/badge/JavaFX-007396?style=flat-square\&logo=java\&logoColor=white)" alt="JavaFX"/>   \<img src="[https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/OOP-Project-6C63FF?style=flat-square](https://img.shields.io/badge/OOP-Project-6C63FF?style=flat-square)" alt="OOP"/> \</p>
 
 ---
 
-## 📖 Tentang Aplikasi
+## Tentang Aplikasi
 
-**Kostify** adalah aplikasi desktop untuk membantu pengelola kost mengurus kamar, penghuni, dan pembayaran sewa dalam satu tempat. Aplikasi ini dikembangkan oleh **Kelompok 5** sebagai tugas kelompok mata kuliah Pemrograman Berorientasi Objek (OOP) di Universitas Syiah Kuala.
+Kostify adalah aplikasi desktop yang dikembangkan untuk membantu pengelola kost dalam mengelola kamar, data penghuni, serta pembayaran sewa secara terintegrasi.
 
-Cara kerjanya: saat dijalankan, aplikasi menampilkan jendela kecil "Kostify Server Aktif" dan menyalakan server lokal di komputer Anda, lalu otomatis membuka antarmuka Kostify di browser. Seluruh data tersimpan di database MySQL.
+Aplikasi ini dikembangkan oleh **Kelompok 5** sebagai tugas kelompok mata kuliah Pemrograman Berorientasi Objek (OOP) di Universitas Syiah Kuala.
 
-## 🎯 Tujuan
+Saat dijalankan, Kostify menampilkan jendela peluncur JavaFX yang mengaktifkan server lokal dan membuka antarmuka aplikasi melalui browser. Seluruh data utama disimpan dalam database MySQL.
 
-Pengelola kost yang masih mencatat secara manual sering kesulitan melacak kamar yang kosong, penghuni yang menunggak, dan cicilan yang sudah masuk. Kostify dibuat untuk:
+## Tujuan
 
-- 🛏️ memantau status kamar (terisi / kosong) secara real-time;
-- 👥 mendata penghuni, mulai dari masuk sampai keluar;
-- 💳 membuat tagihan sewa bulanan otomatis dan mencatat pembayarannya, termasuk sistem 50/50 dan cicilan, lengkap dengan foto bukti transfer;
-- 📊 menampilkan ringkasan pendapatan dan tunggakan di dashboard.
+Pengelolaan kost secara manual dapat menyulitkan pengelola dalam memantau ketersediaan kamar, mencatat penghuni, serta melacak pembayaran dan tunggakan.
 
-Dari sisi akademik, proyek ini menjadi sarana menerapkan konsep OOP (enkapsulasi, pemisahan kelas berdasarkan tanggung jawab, dan arsitektur berlapis) pada aplikasi berbasis basis data.
+Kostify dikembangkan untuk membantu proses tersebut melalui beberapa fungsi utama:
 
-## ✨ Fitur
+- Memantau status kamar, baik terisi maupun kosong.
+- Mengelola data penghuni dari awal masuk hingga keluar.
+- Membuat tagihan sewa bulanan secara otomatis.
+- Mencatat pembayaran lunas, pembayaran 50/50, dan cicilan.
+- Menyimpan bukti pembayaran.
+- Menampilkan ringkasan pendapatan dan tunggakan.
 
-| Fitur | Deskripsi |
-| --- | --- |
-| 🔐 Login pengelola | Masuk dengan email dan password admin |
-| 📊 Dashboard | Jumlah kamar terisi dan kosong, total pendapatan, dan total tunggakan |
-| 🛏️ Manajemen kamar | Tambah, ubah, hapus, cari, dan filter kamar berdasarkan status |
-| 👥 Manajemen penghuni | Tambah, ubah, tandai keluar, dan hapus penghuni; status kamar ikut berubah otomatis |
-| 🧾 Tagihan otomatis | Satu tagihan per penghuni aktif setiap bulan, jatuh tempo tanggal 10, kode berformat `INV-yyyyMM-XXXXXX` |
-| 💳 Tiga metode pembayaran | **Lunas langsung**, **50/50** (2 termin), dan **Cicil** (bebas) |
-| 📷 Bukti transfer | Setiap input pembayaran wajib melampirkan foto (JPG/PNG, maks. 5 MB) |
-| ✅ Tandai lunas manual | Untuk metode cicil, admin menekan tombol "Tandai Lunas" saat cicilan selesai |
-| ⏰ Status otomatis | Tagihan berstatus *Belum Lunas*, *Sebagian*, *Lunas*, atau *Jatuh Tempo* |
-| 🕘 Riwayat pembayaran | Daftar setiap input pembayaran, nominal, tanggal, dan thumbnail bukti per tagihan |
+Dari sisi akademik, proyek ini menjadi sarana penerapan konsep Object Oriented Programming, seperti enkapsulasi, pemisahan tanggung jawab kelas, dan arsitektur berlapis dalam aplikasi berbasis database.
 
-### Aturan Metode Pembayaran
+## Fitur
 
-| Metode | Jumlah input | Bukti transfer | Status Lunas |
-| --- | --- | --- | --- |
-| **Lunas langsung** | 1 kali, nominal penuh | Wajib | Otomatis |
-| **50/50** | 2 kali, masing-masing 50% | Wajib di setiap input | Otomatis setelah input ke-2 |
-| **Cicil** | Bebas berapa kali, nominal bebas (tidak boleh melebihi sisa tagihan) | Wajib di setiap input | Manual, admin menekan "Tandai Lunas" |
+| Fitur              | Deskripsi                                                                  |
+| ------------------ | -------------------------------------------------------------------------- |
+| Login pengelola    | Autentikasi menggunakan email dan password admin                           |
+| Dashboard          | Menampilkan jumlah kamar, pendapatan, dan tunggakan                        |
+| Manajemen kamar    | Menambah, mengubah, menghapus, mencari, dan memfilter kamar                |
+| Manajemen penghuni | Mengelola data penghuni, termasuk status keluar                            |
+| Tagihan otomatis   | Membuat tagihan bulanan untuk penghuni aktif dengan jatuh tempo tanggal 10 |
+| Metode pembayaran  | Mendukung pembayaran lunas, 50/50, dan cicilan                             |
+| Bukti pembayaran   | Mengunggah bukti transfer dalam format JPG atau PNG                        |
+| Status tagihan     | Memantau status belum lunas, sebagian, lunas, dan jatuh tempo              |
+| Riwayat pembayaran | Menampilkan nominal, tanggal, dan bukti pembayaran                         |
 
-Metode dipilih pada input pertama dan terkunci untuk tagihan tersebut.
+### Metode Pembayaran
 
-## 🛠️ Teknologi
+| Metode         | Ketentuan                                  | Status Lunas                       |
+| -------------- | ------------------------------------------ | ---------------------------------- |
+| Lunas langsung | Pembayaran penuh dalam satu kali input     | Otomatis                           |
+| 50/50          | Dua termin, masing-masing 50% dari tagihan | Otomatis setelah termin kedua      |
+| Cicil          | Nominal dan jumlah cicilan fleksibel       | Manual melalui tombol Tandai Lunas |
 
-| Teknologi | Kegunaan |
-| --- | --- |
-| ☕ Java | Bahasa pemrograman utama |
-| 🖼️ JavaFX (`javafx.controls`) | Jendela peluncur aplikasi |
-| 🌐 `com.sun.net.httpserver` | Server HTTP lokal bawaan JDK yang menyajikan antarmuka dan API |
-| 🎨 HTML, CSS, JavaScript | Antarmuka pengguna (di `src/main/resources/ui`) |
-| 🐬 MySQL 8.0 | Basis data |
-| 🔌 MySQL Connector/J 8.4.0 | Koneksi JDBC |
-| 🐳 Docker | Menjalankan MySQL tanpa instalasi manual |
-| 🔧 Make | Otomatisasi unduh dependensi, kompilasi, dan menjalankan aplikasi |
+Setiap input pembayaran wajib menyertakan bukti transfer. Metode pembayaran dipilih pada input pertama dan tidak dapat diubah untuk tagihan tersebut.
 
-## 🧱 Arsitektur
+## Teknologi
+
+| Teknologi             | Kegunaan                                                    |
+| --------------------- | ----------------------------------------------------------- |
+| Java                  | Bahasa pemrograman utama                                    |
+| JavaFX                | Jendela peluncur aplikasi                                   |
+| Java HTTP Server      | Server HTTP lokal untuk antarmuka dan API                   |
+| HTML, CSS, JavaScript | Antarmuka pengguna                                          |
+| MySQL 8.0             | Penyimpanan data                                            |
+| MySQL Connector/J     | Koneksi database melalui JDBC                               |
+| Docker                | Menjalankan database MySQL                                  |
+| Make                  | Otomatisasi dependensi, kompilasi, dan menjalankan aplikasi |
+
+## Arsitektur
 
 ```mermaid
 flowchart LR
-    B["Browser<br/>HTML / CSS / JS"] -->|"HTTP /api/..."| M["MainApp<br/>(JavaFX + HTTP server)"]
+    B["Browser<br/>HTML / CSS / JS"] -->|"HTTP /api/..."| M["MainApp<br/>JavaFX + HTTP Server"]
     M --> F["FrontendBridge"]
     F --> S["KostService<br/>TagihanOtomatisService"]
-    S --> D["DAO<br/>(JDBC)"]
+    S --> D["DAO<br/>JDBC"]
     D --> DB[("MySQL<br/>kostify_db")]
-    S --> U["uploads/bukti<br/>(foto bukti transfer)"]
+    S --> U["uploads/bukti<br/>Bukti Transfer"]
 ```
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 
 ```text
 Kostify/
-├── Makefile                      # perintah: deps, compile, run, db-up, db-down, clean
+├── Makefile
 ├── database/
-│   └── schema.sql                # skema database + data awal
-├── lib/                          # MySQL Connector/J (diunduh oleh make deps)
-├── uploads/bukti/                # foto bukti transfer (dibuat otomatis saat dipakai)
+│   └── schema.sql
+├── lib/
+├── uploads/
+│   └── bukti/
 └── src/main/
     ├── java/com/kostify/
-    │   ├── MainApp.java          # peluncur JavaFX + server HTTP + routing API
-    │   ├── config/               # DatabaseConfig, DatabaseMigration
-    │   ├── model/                # Pengelola, Kamar, Penghuni, Pembayaran, PembayaranDetail
-    │   ├── dao/                  # akses data (JDBC) per entitas
-    │   ├── service/              # KostService, TagihanOtomatisService, BuktiTransferStorage
-    │   └── bridge/               # FrontendBridge (penghubung API dan service, keluaran JSON)
-    └── resources/ui/             # index.html, css/styles.css, js/app.js
+    │   ├── MainApp.java
+    │   ├── config/
+    │   ├── model/
+    │   ├── dao/
+    │   ├── service/
+    │   └── bridge/
+    └── resources/
+        └── ui/
+            ├── index.html
+            ├── css/
+            └── js/
 ```
 
-## 🧰 Persyaratan
+## Persyaratan
 
-- ☕ **JDK 21 atau lebih baru.** Pastikan juga memenuhi syarat minimum versi JavaFX yang dipakai (default `25.0.1`; ubah dengan `make run JFX_VER=<versi>` bila JDK Anda lebih lama).
-- 🐳 **Docker** untuk menjalankan MySQL (atau MySQL 8.0 yang sudah terpasang sendiri).
-- 🔧 **make** dan **curl**.
-- 🌐 Browser modern (Chrome, Firefox, Safari, atau Edge).
-- 🖥️ Perintah `make deps` secara bawaan mengunduh JavaFX untuk **macOS Apple Silicon** (`mac-aarch64`). Untuk sistem lain, ganti `mac-aarch64` di `Makefile` dengan `win` (Windows) atau `linux` (Linux).
+Sebelum menjalankan aplikasi, pastikan perangkat telah memiliki:
 
-## 🚀 Instalasi dan Menjalankan
+- JDK 21 atau lebih baru.
+- Docker untuk menjalankan MySQL, atau MySQL 8.0 yang sudah terpasang.
+- Make dan curl.
+- Browser modern seperti Chrome, Firefox, Safari, atau Edge.
 
-**1. Ambil kode**
+JavaFX versi default yang digunakan adalah `25.0.1`. Sesuaikan versi JavaFX jika menggunakan JDK yang lebih lama.
+
+Dependensi JavaFX pada Makefile secara default ditujukan untuk macOS Apple Silicon (`mac-aarch64`). Untuk Windows atau Linux, sesuaikan platform pada Makefile.
+
+## Instalasi dan Menjalankan
+
+### 1. Clone repository
 
 ```bash
 git clone https://github.com/yuenothingelse/Kostify.git
 cd Kostify
 ```
 
-**2. Unduh dependensi** (MySQL Connector dan JavaFX, cukup sekali)
+### 2. Unduh dependensi
 
 ```bash
 make deps
 ```
 
-**3. Jalankan database MySQL**
+Perintah ini mengunduh JavaFX dan MySQL Connector/J yang diperlukan.
+
+### 3. Jalankan database
 
 ```bash
 make db-up
 ```
 
-Perintah ini membuat container `kostify-mysql` (password root `rootpass`, database `kostify_db`, port `3306`). Tunggu beberapa detik sampai MySQL siap.
+Perintah tersebut menjalankan container MySQL dengan konfigurasi berikut:
 
-**4. Impor skema dan data awal** (cukup sekali untuk database baru)
+| Konfigurasi | Nilai           |
+| ----------- | --------------- |
+| Container   | `kostify-mysql` |
+| Database    | `kostify_db`    |
+| Username    | `root`          |
+| Password    | `rootpass`      |
+| Port        | `3306`          |
+
+Tunggu hingga MySQL siap menerima koneksi.
+
+### 4. Impor database
+
+Untuk database baru, jalankan:
 
 ```bash
 docker exec -i kostify-mysql mysql -uroot -prootpass < database/schema.sql
 ```
 
-**5. Jalankan aplikasi**
+Langkah ini cukup dilakukan sekali untuk database baru.
+
+### 5. Jalankan aplikasi
 
 ```bash
 make run
 ```
 
-Jendela "Kostify Server Aktif" akan muncul dan browser terbuka otomatis. Tutup jendela tersebut untuk menghentikan aplikasi.
+Jendela **Kostify Server Aktif** akan muncul dan browser terbuka secara otomatis.
 
-Perintah lain:
+Untuk menghentikan aplikasi, tutup jendela peluncur tersebut.
 
-| Perintah | Fungsi |
-| --- | --- |
-| `make help` | Menampilkan daftar perintah |
-| `make compile` | Kompilasi kode dan salin resources |
-| `make db-down` | Menghentikan container MySQL |
-| `make clean` | Menghapus folder hasil kompilasi (`out`) |
+### Perintah Makefile
 
-> **Catatan:** pengaturan koneksi database ada di `src/main/java/com/kostify/config/DatabaseConfig.java`. Sesuaikan jika port, username, atau password MySQL Anda berbeda. Skema dari versi sebelumnya akan diperbarui otomatis saat aplikasi dijalankan.
+| Perintah       | Fungsi                                   |
+| -------------- | ---------------------------------------- |
+| `make help`    | Menampilkan daftar perintah              |
+| `make deps`    | Mengunduh dependensi                     |
+| `make compile` | Mengompilasi kode dan menyalin resources |
+| `make run`     | Menjalankan aplikasi                     |
+| `make db-up`   | Menjalankan database MySQL               |
+| `make db-down` | Menghentikan container MySQL             |
+| `make clean`   | Menghapus hasil kompilasi                |
 
-## 🔑 Akun Demo
+Konfigurasi koneksi database dapat ditemukan pada:
 
-| Email | Password |
-| --- | --- |
+`src/main/java/com/kostify/config/DatabaseConfig.java`
+
+Sesuaikan konfigurasi tersebut apabila port, username, atau password MySQL berbeda dari konfigurasi default.
+
+Skema database dari versi sebelumnya akan diperbarui secara otomatis saat aplikasi dijalankan.
+
+## Akun Demo
+
+| Email              | Password   |
+| ------------------ | ---------- |
 | `admin@kostify.id` | `admin123` |
 
-Data awal juga berisi enam kamar contoh (A1–A4, B1–B2).
+Database awal juga menyediakan enam kamar contoh, yaitu A1–A4 dan B1–B2.
 
-## 💡 Contoh Penggunaan
+## Contoh Penggunaan
 
-### 1. Masuk dan menambah penghuni
+### 1. Menambahkan penghuni
 
-1. Login dengan akun demo di atas.
-2. Buka menu **Penghuni** lalu tekan tombol tambah.
-3. Isi nama, nomor HP, alamat asal, pilih kamar yang kosong, dan tanggal masuk, lalu **Simpan**.
-4. Kamar otomatis berubah menjadi *Terisi* dan tagihan bulan itu langsung dibuat di menu **Pembayaran**.
+1. Login menggunakan akun demo.
+2. Buka menu **Penghuni**.
+3. Pilih tombol tambah penghuni.
+4. Isi nama, nomor HP, alamat asal, kamar, dan tanggal masuk.
+5. Simpan data penghuni.
 
-### 2. Membayar dengan metode 50/50
+Setelah penghuni ditambahkan, status kamar berubah menjadi Terisi dan tagihan bulan berjalan dibuat pada menu Pembayaran.
 
-Contoh: kamar A1 dengan tagihan **Rp 1.500.000**.
+### 2. Pembayaran 50/50
 
-1. Menu **Pembayaran** → pada tagihan, tekan **Input Pembayaran**.
-2. Pilih metode **50/50**. Nominal terisi otomatis **Rp 750.000**.
-3. Pilih tanggal bayar, unggah foto bukti transfer, lalu **Simpan Pembayaran**. Status menjadi *Sebagian*.
-4. Tekan **Bayar Termin 2/2**. Nominal terisi sisa **Rp 750.000**, unggah bukti kedua, lalu simpan. Status menjadi *Lunas*.
+Contoh tagihan kamar A1 sebesar Rp1.500.000.
 
-### 3. Membayar dengan metode Cicil
+1. Buka menu **Pembayaran**.
+2. Pilih tagihan dan tekan Input Pembayaran.
+3. Pilih metode 50/50.
+4. Nominal pembayaran pertama terisi Rp750.000.
+5. Pilih tanggal pembayaran dan unggah bukti transfer.
+6. Simpan pembayaran pertama.
+7. Lanjutkan dengan termin kedua sebesar Rp750.000.
 
-Contoh: tagihan **Rp 1.500.000**.
+Setelah kedua termin berhasil dicatat, status tagihan menjadi Lunas.
 
-1. Pilih metode **Cicil**, isi nominal **Rp 500.000**, unggah bukti, lalu simpan (status *Sebagian*).
-2. Tekan **Tambah Cicilan** dan ulangi, misalnya **Rp 400.000** dan **Rp 600.000**, masing-masing dengan bukti transfernya.
-3. Setelah cicilan selesai, tekan **Tandai Lunas** untuk menutup tagihan.
+### 3. Pembayaran cicilan
 
-### 4. Membayar lunas langsung
+Contoh tagihan sebesar Rp1.500.000.
 
-Pilih metode **Lunas Langsung**, nominal terisi penuh, unggah bukti, dan simpan. Status langsung *Lunas*.
+1. Pilih metode Cicil.
+2. Masukkan pembayaran pertama sebesar Rp500.000.
+3. Unggah bukti transfer dan simpan.
+4. Tambahkan cicilan berikutnya, misalnya Rp400.000 dan Rp600.000.
+5. Setelah seluruh pembayaran selesai, tekan Tandai Lunas.
 
-## 🗄️ Dokumentasi Pendukung
+### 4. Pembayaran lunas langsung
 
-- **Skema database:** [`database/schema.sql`](database/schema.sql)
+Pilih metode Lunas Langsung, masukkan nominal penuh, unggah bukti transfer, lalu simpan pembayaran.
+
+Status tagihan akan berubah menjadi Lunas secara otomatis.
+
+## Dokumentasi Database
+
+Skema database tersedia pada berkas [`database/schema.sql`](database/schema.sql).
 
 ```mermaid
 erDiagram
     KAMAR ||--o{ PENGHUNI : "dihuni oleh"
     PENGHUNI ||--o{ PEMBAYARAN : "memiliki tagihan"
-    PEMBAYARAN ||--o{ PEMBAYARAN_DETAIL : "dicicil / diinput"
+    PEMBAYARAN ||--o{ PEMBAYARAN_DETAIL : "memiliki pembayaran"
+
     PENGELOLA {
         int id_pengelola PK
         string email
     }
+
     KAMAR {
         int id_kamar PK
         string nomor
         decimal harga
         enum status
     }
+
     PENGHUNI {
         int id_penghuni PK
         int id_kamar FK
         date tanggal_masuk
         enum status_aktif
     }
+
     PEMBAYARAN {
         int id_pembayaran PK
         int id_penghuni FK
@@ -233,6 +282,7 @@ erDiagram
         enum metode
         enum status
     }
+
     PEMBAYARAN_DETAIL {
         int id_detail PK
         int id_pembayaran FK
@@ -242,27 +292,27 @@ erDiagram
     }
 ```
 
-## 👥 Tim Pengembang
+## Tim Pengembang
 
 Proyek ini dikembangkan oleh **Kelompok 5** untuk mata kuliah Pemrograman Berorientasi Objek, Universitas Syiah Kuala.
 
-| 👨‍💻 Anggota | 🎓 NIM |
-| --- | --- |
-| _Nama anggota 1_ | _NIM_ |
-| _Nama anggota 2_ | _NIM_ |
-| _Nama anggota 3_ | _NIM_ |
-| _Nama anggota 4_ | _NIM_ |
+| Anggota        | NIM |
+| -------------- | --- |
+| Nama anggota 1 | NIM |
+| Nama anggota 2 | NIM |
+| Nama anggota 3 | NIM |
+| Nama anggota 4 | NIM |
 
-## 📦 Maintainer Repositori
+## Maintainer
 
 GitHub: [@yuenothingelse](https://github.com/yuenothingelse)
 
-## 📄 Lisensi
+## Lisensi
 
 Lihat berkas [LICENSE](LICENSE).
 
-<div align="center">
+---
 
-**Dibuat dengan Java ☕ untuk memudahkan pengelolaan kost**
-
-</div>
+\<p align="center">
+&#x20; \<sub>Developed as an Object Oriented Programming project.\</sub>
+\</p>
