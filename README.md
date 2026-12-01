@@ -1,3 +1,4 @@
+<div align="center">
 # Kostify
 
 **Sistem Manajemen Kost**
@@ -7,6 +8,7 @@ Aplikasi desktop untuk membantu pengelola kost mengelola kamar, penghuni, dan pe
 Proyek Object Oriented Programming — Universitas Syiah Kuala
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Java"/>   \<img src="[https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=java&logoColor=white](https://img.shields.io/badge/JavaFX-007396?style=flat-square\&logo=java\&logoColor=white)" alt="JavaFX"/>   \<img src="[https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>   \<img src="[https://img.shields.io/badge/OOP-Project-6C63FF?style=flat-square](https://img.shields.io/badge/OOP-Project-6C63FF?style=flat-square)" alt="OOP"/> \</p>
+</div>
 
 ---
 
