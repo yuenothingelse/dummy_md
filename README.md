@@ -17,6 +17,8 @@ Proyek Object Oriented Programming — Java, JavaFX, dan MySQL
 
 </div>
 
+---
+
 ## 📖 Tentang Aplikasi
 
 **Kostify** adalah aplikasi desktop untuk membantu pengelola kost mengurus kamar, penghuni, dan pembayaran sewa dalam satu tempat. Aplikasi ini dikembangkan oleh **Kelompok 5** sebagai tugas kelompok mata kuliah Pemrograman Berorientasi Objek (OOP) di Universitas Syiah Kuala.
