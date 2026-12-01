@@ -11,7 +11,13 @@ Proyek Object Oriented Programming
 
 </div>
 
+<div align="center">
+  <img src="screenshots/splashscreen.png" alt="Kostify splashscreen" width="48%">
+  <img src="screenshots/dashboard.png" alt="Kostify Dashboard" width="48%">
+</div>
+
 ---
+
 
 ## Tentang Aplikasi
 
